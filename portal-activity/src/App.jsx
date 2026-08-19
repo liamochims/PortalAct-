@@ -1,18 +1,17 @@
 import React, { useState } from 'react';
 import './App.css';
-import Navbar from './components/Navbar.jsx';
-import Home from './pages/Home.jsx';
-import Login from './pages/Login.jsx';
-import GradeEvaluation from './pages/GradeEvaluation.jsx';
-import PasswordChecker from './pages/PasswordChecker.jsx';
-import ElectricityBill from './pages/ElectricityBill.jsx';
-import AttendanceChecker from './pages/AttendanceChecker.jsx';
+import Navbar from './Navbar.jsx';
+import Home from './Home.jsx';
+import Login from './Login.jsx';
+import GradeEvaluation from './GradeEvaluation.jsx';
+import PasswordChecker from './PasswordChecker.jsx';
+import ElectricityBill from './ElectricityBill.jsx';
+import AttendanceChecker from './AttendanceChecker.jsx';
 
 function App() {
   const [activePage, setActivePage] = useState('home');
 
   const renderPage = () => {
-    console.log('current page:', activePage);
     switch (activePage) {
       case 'home':
         return <Home setActivePage={setActivePage} />;
