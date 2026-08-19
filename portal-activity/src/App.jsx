@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import './App.css';
-import Navbar from './components/Navbar.jsx';
-import Home from './pages/Home.jsx';
-import Login from './pages/Login.jsx';
-import GradeEvaluation from './pages/GradeEvaluation.jsx';
-import PasswordChecker from './pages/PasswordChecker.jsx';
-import ElectricityBill from './pages/ElectricityBill.jsx';
+import Navbar from './components/Navbar.jsx';    
+import Home from './pages/Home.jsx';              
+import Login from './pages/Login.jsx';            
+import GradeEvaluation from './pages/GradeEvaluation.jsx';   
+import PasswordChecker from './pages/PasswordChecker.jsx';   
+import ElectricityBill from './pages/ElectricityBill.jsx';  
 import AttendanceChecker from './pages/AttendanceChecker.jsx';
 
 function App() {
