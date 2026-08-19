@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './App.css';
 
-import Navbar from './components/Navbar.jsx';
+import Navbar from './components/NavBar.jsx';
 
 import Home from './pages/Home.jsx';
 import Login from './pages/Login.jsx';
