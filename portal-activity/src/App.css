@@ -31,7 +31,7 @@ button {
   cursor: pointer;
 }
 
-.app {
+.App {
   min-height: 100vh;
 }
 
@@ -94,7 +94,7 @@ button {
 
 /* Main */
 
-main {
+.content {
   width: 100%;
   max-width: 1150px;
   margin: auto;
@@ -491,7 +491,7 @@ input.error {
     font-size: 12px;
   }
 
-  main {
+  .content {
     padding: 28px 16px 40px;
   }
 
@@ -531,7 +531,7 @@ input.error {
     padding: 11px 14px;
   }
 
-  main {
+  .content {
     padding: 23px 13px;
   }
 
